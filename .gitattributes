@@ -8,3 +8,7 @@
 *.expected text eol=lf
 *.json text eol=lf
 *.md text eol=lf
+
+# .mc is minic, which Linguist has no definition for, so it guesses Monkey C
+# from the extension. Leave these programs out of the language statistics.
+*.mc -linguist-detectable
